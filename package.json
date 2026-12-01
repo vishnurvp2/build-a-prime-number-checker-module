@@ -1,0 +1,23 @@
+{
+  "name": "build-a-prime-number-checker-module",
+  "version": "1.0.0",
+  "description": "prime number checker",
+  "keywords": [
+    "prime",
+    "number",
+    "number",
+    "primenumber",
+    "check"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "\"git\""
+  },
+  "license": "MIT",
+  "author": "vishnuprasad",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "node index.test.js"
+  }
+}
